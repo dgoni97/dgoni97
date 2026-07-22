@@ -53,7 +53,4 @@ without sending any on-chain transactions.
 Building a public, verifiable audit track record through competitive security contests, and taking
 on remote automation and backend work. Advanced hands-on crypto user since 2017.
 
-## Reach me
 
-Telegram [@rubiesteel](https://t.me/rubiesteel) · Discord `gyooo11` · zfk221108@gmail.com
-Remote, UTC+7. English (written, professional), Russian (native). Async and text-first.
