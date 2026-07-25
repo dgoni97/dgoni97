@@ -15,10 +15,26 @@ remote, async, and text-first.
 - **Trading & data systems:** probabilistic modeling, calibration against real outcomes,
   backtesting, drift monitoring, champion/challenger rollouts.
 - **Web3 security research:** attacker-style review of smart contracts, access-control and
-  trust-architecture flaws, proof-of-concept validation. Human-directed, AI-augmented: I set the
-  hypotheses, read the code, and validate every finding.
+  trust-architecture flaws, proof-of-concept validation. 17 valid findings on CodeHawks First
+  Flights, each with an exploit that runs. Human-directed, AI-augmented: I set the hypotheses, read
+  the code, and validate every finding.
 
 ## Featured projects
+
+**[scout-osint](https://github.com/dgoni97/scout-osint)**
+A single-operator OSINT and research aggregation agent. Give it a domain, company, username, email,
+or topic and it collects public information through 17 collectors, correlates identifiers into a
+confidence-scored entity graph, has an LLM write a structured report, and serves it on a local
+dashboard. About 16,300 lines of Python across 115 commits, with **733 tests** and all network
+mocked. Standard-library first, SQLite encrypted at rest, prompt-injection isolation in the
+synthesis layer, and a written spec with hard ethics constraints: public data only.
+
+**[codehawks-findings](https://github.com/dgoni97/codehawks-findings)**
+Selected smart-contract security findings from CodeHawks First Flights, published as full write-ups
+with runnable Foundry and Anchor proof-of-concept exploits. 17 valid findings overall (8 High,
+7 Medium, 2 Low) across three contests; the six published here were picked to span distinct
+vulnerability classes rather than to pad a count.
+Profile: [profiles.cyfrin.io/u/augustwh11](https://profiles.cyfrin.io/u/augustwh11).
 
 **[weather-prediction-market-bot](https://github.com/dgoni97/weather-prediction-market-bot)**
 An automated Polymarket trading system, about 32,000 lines of Python built solo across 54 commits.
@@ -50,7 +66,8 @@ without sending any on-chain transactions.
 
 ## Now
 
-Building a public, verifiable audit track record through competitive security contests, and taking
-on remote automation and backend work. Advanced hands-on crypto user since 2017.
+17 valid findings on CodeHawks First Flights so far; next up is live competitive audits, where
+findings are ranked against production protocols. Also taking on remote automation, backend, and
+OSINT/research-tooling work. Advanced hands-on crypto user since 2017.
 
 
