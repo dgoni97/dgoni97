@@ -21,7 +21,7 @@ remote, async, and text-first.
 
 ## Featured projects
 
-**[scout-osint](https://github.com/dgoni97/scout-osint)**
+**[scout-osint](https://github.com/Augustforge/scout-osint)**
 A single-operator OSINT and research aggregation agent. Give it a domain, company, username, email,
 or topic and it collects public information through 17 collectors, correlates identifiers into a
 confidence-scored entity graph, has an LLM write a structured report, and serves it on a local
@@ -29,14 +29,14 @@ dashboard. About 16,300 lines of Python across 115 commits, with **733 tests** a
 mocked. Standard-library first, SQLite encrypted at rest, prompt-injection isolation in the
 synthesis layer, and a written spec with hard ethics constraints: public data only.
 
-**[codehawks-findings](https://github.com/dgoni97/codehawks-findings)**
+**[codehawks-findings](https://github.com/Augustforge/codehawks-findings)**
 Selected smart-contract security findings from CodeHawks First Flights, published as full write-ups
 with runnable Foundry and Anchor proof-of-concept exploits. 17 valid findings overall (8 High,
 7 Medium, 2 Low) across three contests; the six published here were picked to span distinct
 vulnerability classes rather than to pad a count.
 Profile: [profiles.cyfrin.io/u/augustwh11](https://profiles.cyfrin.io/u/augustwh11).
 
-**[weather-prediction-market-bot](https://github.com/dgoni97/weather-prediction-market-bot)**
+**[weather-prediction-market-bot](https://github.com/Augustforge/weather-prediction-market-bot)**
 An automated Polymarket trading system, about 32,000 lines of Python built solo across 54 commits.
 Forecasts station-level temperature from multiple meteorological models, builds calibrated
 probability distributions over market bins, and enters positions with positive expected value.
@@ -44,12 +44,12 @@ Engineered for safe operation: champion/challenger, shadow runtime, dual-write, 
 monitoring, systemd deployment, rollback runbooks, and a 1,100+ line test suite. Runs in paper
 mode by design, as an engineering and research project.
 
-**[postmortem-key-compromise-collateral-trust](https://github.com/dgoni97/postmortem-key-compromise-collateral-trust)**
+**[postmortem-key-compromise-collateral-trust](https://github.com/Augustforge/postmortem-key-compromise-collateral-trust)**
 A security post-mortem of an admin-key compromise on the Echo protocol (Monad): unauthorized mint
 and chained exploitation through lending protocols, with a trust-architecture checklist (single EOA
 mint authority, missing timelock, and more).
 
-**[technique-eth-call-state-override](https://github.com/dgoni97/technique-eth-call-state-override)**
+**[technique-eth-call-state-override](https://github.com/Augustforge/technique-eth-call-state-override)**
 A write-up on using the eth_call state override to binary-search threshold values inside contracts
 without sending any on-chain transactions.
 
